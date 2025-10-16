@@ -354,8 +354,5 @@ Your submission will show:
 
 **Good luck with your Alexa submission!** 🚀
 
----
 
-**👉 START HERE**: [`DEPLOYMENT_READY.md`](./DEPLOYMENT_READY.md)
 
-Built with ❤️ | Full-Stack Todo Application | Production Ready
